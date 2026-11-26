@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>RFID and Asset Tracking on Plastic Pallets: Implementation Guide | Heavydutyplasticpallets</title>
+  <meta name="description" content="How to deploy RFID and asset tracking on plastic pallet fleets: tag placement, portal design, pilot milestones, integration, and payback modeling basics.">
+  <link rel="canonical" href="https://heavydutyplasticpallets.com/blog/plastic-pallet-rfid-asset-tracking.html">
+  <meta property="og:title" content="RFID and Asset Tracking on Plastic Pallets: Implementation Guide">
+  <meta property="og:description" content="How to deploy RFID and asset tracking on plastic pallet fleets: tag placement, portal design, pilot milestones, integration, and payback modeling basics.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://heavydutyplasticpallets.com/blog/plastic-pallet-rfid-asset-tracking.html">
+  <meta property="og:image" content="https://brazenproducts.github.io/elipacko-assets/orange-box.jpg">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="600">
+  <meta property="og:site_name" content="Heavydutyplasticpallets">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RFID and Asset Tracking on Plastic Pallets: Implementation Guide">
+  <meta name="twitter:description" content="How to deploy RFID and asset tracking on plastic pallet fleets: tag placement, portal design, pilot milestones, integration, and payback modeling basics.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RFID and Asset Tracking on Plastic Pallets: Implementation Guide","description":"How to deploy RFID and asset tracking on plastic pallet fleets: tag placement, portal design, pilot milestones, integration, and payback modeling basics.","url":"https://heavydutyplasticpallets.com/blog/plastic-pallet-rfid-asset-tracking.html","datePublished":"2026-11-26","dateModified":"2026-11-26","publisher":{"@type":"Organization","name":"Elipacko USA","url":"https://elipacko.com"}}</script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a1a1a;line-height:1.75}
+    header{border-bottom:1px solid #e5e5e5;padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff;z-index:100}
+    .brand{font-size:.95rem;font-weight:800;color:#1a1a1a;letter-spacing:-.4px;text-decoration:none}
+    .brand em{color:#d97706;font-style:normal}
+    nav a{color:#555;font-size:.8rem;text-decoration:none;font-weight:500;margin-left:1.4rem}
+    nav a:hover{color:#d97706}
+    .wrap{max-width:740px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+    .post-cat{font-size:.72rem;color:#d97706;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:.6rem}
+    h1{font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;line-height:1.18;margin-bottom:.9rem;color:#0a1628}
+    .byline{font-size:.78rem;color:#aaa;border-bottom:1px solid #eee;padding-bottom:1.1rem;margin-bottom:1.8rem}
+    h2{font-size:1.05rem;font-weight:700;color:#0a1628;margin:2.2rem 0 .6rem}
+    h3{font-size:.96rem;font-weight:700;color:#0a1628;margin:1.6rem 0 .4rem}
+    p{color:#3d3d3d;margin-bottom:1rem;font-size:.97rem}
+    ul,ol{color:#3d3d3d;font-size:.97rem;padding-left:1.5rem;margin-bottom:1rem}
+    li{margin-bottom:.45rem}
+    a{color:#d97706;font-weight:600;text-decoration:none}
+    a:hover{text-decoration:underline}
+    strong{color:#1a1a1a}
+    .cta{background:#fffbf0;border:1.5px solid #d97706;border-radius:8px;padding:1.4rem 1.6rem;margin:2.2rem 0}
+    .cta p{margin-bottom:.4rem;color:#78350f}
+    .cta a{color:#78350f;font-weight:700}
+    footer{border-top:1px solid #eee;padding:2rem 1.5rem;text-align:center;color:#bbb;font-size:.76rem;max-width:740px;margin:0 auto}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Heavydutyplasticpallets <em>Guide</em></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/blog/index.html">Blog</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <p class="post-cat">How-To</p>
+    <h1>RFID and Asset Tracking on Plastic Pallets: Implementation Guide</h1>
+    <p class="byline">Heavydutyplasticpallets Editorial &bull; November 2026</p>
+    <p>Every closed-loop pallet pool loses pallets, and most operators cannot say how many. Ask a facility manager how many units left the building last year and returned, and the honest answer is usually a range. That uncertainty is expensive: replacement purchases, emergency rentals, and labor spent on manual cycle counts all trace back to the absence of unit-level visibility. RFID is the standard answer, and on plastic pallets it is far easier to implement than on wood.</p>
+<h2>Why Plastic Pallets Tag Better</h2>
+<p>Wood is a hostile substrate for UHF tags. Moisture content varies, nails and staples detune antennas, and surface mounting on a rough board rarely survives a year of handling. Plastic is uniform, dry, and dimensionally stable, and it can accept a tag cavity molded directly into the pallet during production. An embedded tag sits flush with the surface, cannot be scraped off in normal handling, and reads consistently because its orientation relative to the antenna is fixed by the mold rather than by whoever applied a label.</p>
+<p>That last point is the one that matters at scale. Consistency of tag position is worth more than tag quality, because read rate depends on geometry as much as on the chip.</p>
+<h2>Tag Options and Placement</h2>
+<p>Three configurations cover most deployments:</p>
+<ul>
+<li><strong>Molded cavity, embedded tag.</strong> The most durable option, and the one to specify at the time of purchase. Requires the pallet supplier to mold a pocket and pot the tag during production.</li>
+<li><strong>Surface mount in a recess.</strong> A retrofit option for existing fleets, typically a ruggedized label in a protected recess. Good durability, lower cost, slightly shorter read range.</li>
+<li><strong>Corner or block mount.</strong> Useful when the deck must remain perfectly flat, but more exposed to impact and more variable in orientation at a portal.</li>
+</ul>
+<p>For freezer and washdown environments, confirm the tag's temperature rating and its survival through the pallet washer, including chemical exposure. A tag that reads perfectly on the dock and fails after forty wash cycles is a pilot that fails later than expected.</p>
+<h2>Designing the Read Points</h2>
+<p>Read rate is a system property, not a tag property. Three read points usually justify the investment:</p>
+<ul>
+<li><strong>Dock portals.</strong> Fixed readers with antennas on both sides of a doorway capture every pallet entering or leaving. This is where the loss data comes from.</li>
+<li><strong>Forklift-mounted readers.</strong> Useful for confirming moves within a large facility without additional infrastructure, though read quality depends on antenna placement.</li>
+<li><strong>Handheld counts.</strong> A backup for exceptions and periodic audits, and a practical way to establish a baseline before fixed infrastructure is installed.</li>
+</ul>
+<p>Test the portal with the pallet loaded, wrapped, and stacked, because a unit load blocks signal in ways an empty pallet does not. A read rate quoted on bare pallets should be discounted heavily.</p>
+<h2>Running a Pilot That Answers the Question</h2>
+<p>A pilot is not a demonstration. Tag 300 to 500 pallets in one lane, install one portal, and run for 90 days. Define success before starting: a read rate above 95 percent at the portal, a measurable reduction in unexplained shrinkage, and a cycle count completed in hours rather than days. If any of those miss, fix the geometry rather than buying more readers.</p>
+<h2>Making the Data Useful</h2>
+<p>Tag data becomes valuable only when it reaches a system that acts on it. At minimum, integrate reads into the WMS or ERP so that a pallet's location and dwell time are visible without a manual transaction. Two metrics pay for the project fastest: shrinkage, meaning units that exit and never return, and dwell time, meaning pallets sitting loaded past their scheduled ship date. Both are invisible in a manual pool and convert directly into working capital.</p>
+<h2>Costs and Payback</h2>
+<p>Tag cost is the smallest line. Fixed readers and portal installation dominate capital cost, and integration labor typically exceeds both. Payback usually comes from three sources: reduced replacement purchases, lower rental spend during peak, and labor recovered from manual counts. Fleets above roughly 2,000 units in a multi-site loop generally show payback inside two years; smaller pools often do better with handheld-only tracking and no fixed infrastructure.</p>
+<h2>Specifying Tag-Ready Pallets</h2>
+<p>If tracking is on the roadmap, raise it at the point of purchase rather than retrofit later, because a molded cavity costs very little when designed in and a great deal when added afterward. Buyers specifying <a href="https://elipacko.com/pp-pallets/">heavy duty plastic pallets</a> can request a tag cavity as part of the tooling configuration, and can align tote and container tagging with the same approach across the <a href="https://elipacko.com/products/">Elipacko plastic packaging products</a> range. Elipacko manufactures in Thailand and Vietnam, which keeps custom tooling changes inside a single production relationship and avoids the antidumping exposure attached to some origins.</p>
+
+  </div>
+  <footer>
+    <p>&copy; 2026 Heavydutyplasticpallets — Industry guides and packaging information</p>
+  </footer>
+</body>
+</html>
